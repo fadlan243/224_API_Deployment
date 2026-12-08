@@ -12,7 +12,7 @@ const pg = require('pg');
 
 let sequelize;
 if (config.use_env_variable) {
-  const connectionUrl = process.env(config.use_env_variable);
+  const connectionUrl = process.env[config.use_env_variable];
 
   const url = new URL(connectionUrl);
 
